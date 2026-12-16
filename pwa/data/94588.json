@@ -6,7 +6,7 @@
     "lng": -121.8957
   },
   "radius": 100.0,
-  "updated": "2026-12-15T13:07Z",
+  "updated": "2026-12-16T07:50Z",
   "warehouses": [
     {
       "id": 1341,
@@ -38,8 +38,8 @@
       "latitude": 37.782,
       "longitude": -121.973,
       "distance": 7.7828052973914135,
-      "regular": 4.859,
-      "premium": 5.459
+      "regular": 4.799,
+      "premium": 5.399
     },
     {
       "id": 823,
@@ -50,7 +50,7 @@
       "longitude": -122.103,
       "distance": 11.406611856123856,
       "regular": 4.859,
-      "premium": 5.199
+      "premium": 5.259
     },
     {
       "id": 1061,
@@ -61,7 +61,7 @@
       "longitude": -122.09,
       "distance": 11.736480820029042,
       "regular": 4.859,
-      "premium": 5.359
+      "premium": 5.299
     },
     {
       "id": 1660,
@@ -71,7 +71,7 @@
       "latitude": 37.526,
       "longitude": -121.999,
       "distance": 12.488653680915261,
-      "regular": 4.649,
+      "regular": 4.639,
       "premium": 5.039
     },
     {
@@ -127,7 +127,7 @@
       "longitude": -121.884,
       "distance": 20.53758973178552,
       "regular": 4.759,
-      "premium": 5.099
+      "premium": 5.159
     },
     {
       "id": 423,
@@ -137,8 +137,8 @@
       "latitude": 37.372,
       "longitude": -121.995,
       "distance": 22.4391728051937,
-      "regular": 4.759,
-      "premium": 5.059
+      "regular": 4.699,
+      "premium": 5.099
     },
     {
       "id": 1002,
@@ -160,7 +160,7 @@
       "longitude": -122.216,
       "distance": 22.67186456745462,
       "regular": 4.959,
-      "premium": 5.399
+      "premium": 5.359
     },
     {
       "id": 129,
@@ -193,7 +193,7 @@
       "longitude": -121.811,
       "distance": 25.917610526983385,
       "regular": 4.759,
-      "premium": 5.159
+      "premium": 5.199
     },
     {
       "id": 148,
@@ -215,7 +215,7 @@
       "longitude": -122.321,
       "distance": 27.388850251571846,
       "regular": 4.959,
-      "premium": 5.459
+      "premium": 5.399
     },
     {
       "id": 422,
@@ -225,8 +225,8 @@
       "latitude": 37.642,
       "longitude": -122.401,
       "distance": 27.79492481360036,
-      "regular": 4.939,
-      "premium": 5.459
+      "regular": 4.959,
+      "premium": 5.359
     },
     {
       "id": 475,
@@ -237,7 +237,7 @@
       "longitude": -122.448,
       "distance": 30.221837121988376,
       "regular": 4.959,
-      "premium": 5.459
+      "premium": 5.399
     },
     {
       "id": 1267,
@@ -259,7 +259,7 @@
       "longitude": -122.225,
       "distance": 35.32340476247872,
       "regular": 4.859,
-      "premium": 5.299
+      "premium": 5.279
     },
     {
       "id": 1031,
@@ -280,7 +280,7 @@
       "latitude": 38.215,
       "longitude": -122.145,
       "distance": 38.88201974338487,
-      "regular": 4.899,
+      "regular": 4.859,
       "premium": 5.459
     },
     {
@@ -291,8 +291,8 @@
       "latitude": 38.019,
       "longitude": -121.292,
       "distance": 40.097056421068274,
-      "regular": 4.499,
-      "premium": 5.099
+      "regular": 4.359,
+      "premium": 4.959
     },
     {
       "id": 1679,
@@ -302,8 +302,8 @@
       "latitude": 38.252,
       "longitude": -122.279,
       "distance": 44.221746301739806,
-      "regular": 4.999,
-      "premium": 5.349
+      "regular": 4.899,
+      "premium": 5.399
     },
     {
       "id": 1091,
@@ -313,7 +313,7 @@
       "latitude": 38.1,
       "longitude": -121.264,
       "distance": 44.68487303698493,
-      "regular": 4.699,
+      "regular": 4.739,
       "premium": 5.159
     },
     {
@@ -324,8 +324,8 @@
       "latitude": 37.702,
       "longitude": -121.067,
       "distance": 45.28754400398353,
-      "regular": 4.659,
-      "premium": 5.299
+      "regular": 4.599,
+      "premium": 5.399
     },
     {
       "id": 694,
@@ -336,7 +336,7 @@
       "longitude": -121.98,
       "distance": 46.05516773736649,
       "regular": 4.899,
-      "premium": 5.499
+      "premium": 5.459
     },
     {
       "id": 149,
@@ -347,7 +347,7 @@
       "longitude": -122.033,
       "distance": 49.07383432591178,
       "regular": 4.799,
-      "premium": 5.479
+      "premium": 5.429
     },
     {
       "id": 760,
@@ -358,7 +358,7 @@
       "longitude": -121.556,
       "distance": 50.473767641690664,
       "regular": 5.079,
-      "premium": 5.499
+      "premium": 5.479
     },
     {
       "id": 1683,
@@ -401,7 +401,7 @@
       "latitude": 38.468,
       "longitude": -121.414,
       "distance": 59.9262597584583,
-      "regular": 4.859,
+      "regular": 4.799,
       "premium": 5.159
     },
     {
@@ -434,7 +434,7 @@
       "latitude": 38.42,
       "longitude": -122.712,
       "distance": 67.29843407483122,
-      "regular": 4.999,
+      "regular": 4.979,
       "premium": 5.359
     },
     {
@@ -456,8 +456,8 @@
       "latitude": 38.588,
       "longitude": -121.264,
       "distance": 71.0244233080868,
-      "regular": 4.799,
-      "premium": 5.559
+      "regular": 4.759,
+      "premium": 5.499
     },
     {
       "id": 131,
@@ -467,8 +467,8 @@
       "latitude": 36.617,
       "longitude": -121.845,
       "distance": 73.95338057009184,
-      "regular": 4.879,
-      "premium": 5.179
+      "regular": 4.859,
+      "premium": 5.159
     },
     {
       "id": 771,
