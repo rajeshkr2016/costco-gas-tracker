@@ -6,7 +6,7 @@
     "lng": -121.8957
   },
   "radius": 100.0,
-  "updated": "2026-12-18T06:06Z",
+  "updated": "2026-12-18T20:54Z",
   "warehouses": [
     {
       "id": 1341,
@@ -16,8 +16,8 @@
       "latitude": 37.695,
       "longitude": -121.917,
       "distance": 1.2794782687216448,
-      "regular": 4.859,
-      "premium": 5.399
+      "regular": 4.799,
+      "premium": 5.359
     },
     {
       "id": 146,
@@ -28,7 +28,7 @@
       "longitude": -121.812,
       "distance": 4.69967898617688,
       "regular": 4.799,
-      "premium": 5.359
+      "premium": 5.399
     },
     {
       "id": 21,
@@ -71,8 +71,8 @@
       "latitude": 37.526,
       "longitude": -121.999,
       "distance": 12.488653680915261,
-      "regular": 4.599,
-      "premium": 4.999
+      "regular": 4.529,
+      "premium": 4.929
     },
     {
       "id": 778,
@@ -94,7 +94,7 @@
       "longitude": -122.182,
       "distance": 15.802326283544032,
       "regular": 4.859,
-      "premium": 5.399
+      "premium": 5.359
     },
     {
       "id": 663,
@@ -115,7 +115,7 @@
       "latitude": 37.957,
       "longitude": -121.746,
       "distance": 20.333211331734145,
-      "regular": 4.899,
+      "regular": 4.859,
       "premium": 5.399
     },
     {
@@ -126,7 +126,7 @@
       "latitude": 37.39,
       "longitude": -121.884,
       "distance": 20.53758973178552,
-      "regular": 4.799,
+      "regular": 4.779,
       "premium": 5.159
     },
     {
@@ -171,7 +171,7 @@
       "longitude": -121.939,
       "distance": 22.929077346011805,
       "regular": 4.699,
-      "premium": 5.159
+      "premium": 5.099
     },
     {
       "id": 658,
@@ -181,7 +181,7 @@
       "latitude": 37.751,
       "longitude": -121.475,
       "distance": 23.394638633547547,
-      "regular": 4.659,
+      "regular": 4.699,
       "premium": 5.259
     },
     {
@@ -225,7 +225,7 @@
       "latitude": 37.642,
       "longitude": -122.401,
       "distance": 27.79492481360036,
-      "regular": 4.939,
+      "regular": 4.899,
       "premium": 5.359
     },
     {
@@ -269,7 +269,7 @@
       "latitude": 37.785,
       "longitude": -121.26,
       "distance": 35.361578350100956,
-      "regular": 4.289,
+      "regular": 4.339,
       "premium": 4.899
     },
     {
@@ -324,8 +324,8 @@
       "latitude": 37.702,
       "longitude": -121.067,
       "distance": 45.28754400398353,
-      "regular": 4.559,
-      "premium": 5.399
+      "regular": 4.659,
+      "premium": 5.359
     },
     {
       "id": 694,
@@ -335,7 +335,7 @@
       "latitude": 38.351,
       "longitude": -121.98,
       "distance": 46.05516773736649,
-      "regular": 4.899,
+      "regular": 4.859,
       "premium": 5.459
     },
     {
@@ -368,7 +368,7 @@
       "latitude": 37.711,
       "longitude": -120.969,
       "distance": 50.65374029760328,
-      "regular": 4.399,
+      "regular": 4.499,
       "premium": 5.139
     },
     {
@@ -412,7 +412,7 @@
       "latitude": 38.353,
       "longitude": -122.717,
       "distance": 64.09715071238064,
-      "regular": 5.059,
+      "regular": 4.999,
       "premium": 5.499
     },
     {
@@ -434,7 +434,7 @@
       "latitude": 38.42,
       "longitude": -122.712,
       "distance": 67.29843407483122,
-      "regular": 4.959,
+      "regular": 4.949,
       "premium": 5.359
     },
     {
@@ -478,7 +478,7 @@
       "latitude": 38.69,
       "longitude": -121.298,
       "distance": 76.45453466078638,
-      "regular": 4.659,
+      "regular": 4.699,
       "premium": 5.199
     },
     {
@@ -500,8 +500,8 @@
       "latitude": 38.754,
       "longitude": -121.366,
       "distance": 79.058227790894,
-      "regular": 4.639,
-      "premium": 5.199
+      "regular": 4.659,
+      "premium": 5.259
     },
     {
       "id": 142,
@@ -511,7 +511,7 @@
       "latitude": 37.303,
       "longitude": -120.497,
       "distance": 81.0869791071795,
-      "regular": 4.729,
+      "regular": 4.699,
       "premium": 5.159
     },
     {
@@ -522,8 +522,8 @@
       "latitude": 38.78,
       "longitude": -121.267,
       "distance": 82.79418682838931,
-      "regular": 4.639,
-      "premium": 5.199
+      "regular": 4.659,
+      "premium": 5.259
     }
   ]
 }
