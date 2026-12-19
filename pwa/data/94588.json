@@ -6,7 +6,7 @@
     "lng": -121.8957
   },
   "radius": 100.0,
-  "updated": "2026-12-19T05:52Z",
+  "updated": "2026-12-19T20:00Z",
   "warehouses": [
     {
       "id": 1341,
@@ -280,7 +280,7 @@
       "latitude": 38.215,
       "longitude": -122.145,
       "distance": 38.88201974338487,
-      "regular": 4.859,
+      "regular": 4.899,
       "premium": 5.499
     },
     {
@@ -324,7 +324,7 @@
       "latitude": 37.702,
       "longitude": -121.067,
       "distance": 45.28754400398353,
-      "regular": 4.659,
+      "regular": 4.599,
       "premium": 5.359
     },
     {
@@ -335,7 +335,7 @@
       "latitude": 38.351,
       "longitude": -121.98,
       "distance": 46.05516773736649,
-      "regular": 4.859,
+      "regular": 4.799,
       "premium": 5.459
     },
     {
@@ -445,8 +445,8 @@
       "latitude": 38.672,
       "longitude": -121.723,
       "distance": 68.63337919875319,
-      "regular": 4.399,
-      "premium": 4.799
+      "regular": 4.359,
+      "premium": 4.759
     },
     {
       "id": 438,
@@ -467,8 +467,8 @@
       "latitude": 36.617,
       "longitude": -121.845,
       "distance": 73.95338057009184,
-      "regular": 4.839,
-      "premium": 5.139
+      "regular": 4.799,
+      "premium": 5.239
     },
     {
       "id": 771,
@@ -489,7 +489,7 @@
       "latitude": 38.645,
       "longitude": -121.11,
       "distance": 78.6877817203805,
-      "regular": 4.939,
+      "regular": 4.999,
       "premium": 5.599
     },
     {
@@ -511,8 +511,8 @@
       "latitude": 37.303,
       "longitude": -120.497,
       "distance": 81.0869791071795,
-      "regular": 4.699,
-      "premium": 5.159
+      "regular": 4.799,
+      "premium": 5.259
     },
     {
       "id": 29,
