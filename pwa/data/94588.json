@@ -6,7 +6,7 @@
     "lng": -121.8957
   },
   "radius": 100.0,
-  "updated": "2026-12-19T20:00Z",
+  "updated": "2026-12-20T05:50Z",
   "warehouses": [
     {
       "id": 1341,
@@ -16,8 +16,8 @@
       "latitude": 37.695,
       "longitude": -121.917,
       "distance": 1.2794782687216448,
-      "regular": 4.799,
-      "premium": 5.359
+      "regular": 4.699,
+      "premium": 5.259
     },
     {
       "id": 146,
