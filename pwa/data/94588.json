@@ -6,7 +6,7 @@
     "lng": -121.8957
   },
   "radius": 100.0,
-  "updated": "2026-12-20T20:23Z",
+  "updated": "2026-12-21T06:44Z",
   "warehouses": [
     {
       "id": 1341,
@@ -115,7 +115,7 @@
       "latitude": 37.957,
       "longitude": -121.746,
       "distance": 20.333211331734145,
-      "regular": 4.829,
+      "regular": 4.859,
       "premium": 5.399
     },
     {
@@ -292,7 +292,7 @@
       "longitude": -121.292,
       "distance": 40.097056421068274,
       "regular": 4.399,
-      "premium": 4.959
+      "premium": 4.999
     },
     {
       "id": 1679,
@@ -500,7 +500,7 @@
       "latitude": 38.754,
       "longitude": -121.366,
       "distance": 79.058227790894,
-      "regular": 4.559,
+      "regular": 4.599,
       "premium": 5.179
     },
     {
